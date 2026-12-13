@@ -1,9 +1,14 @@
-<h1 align="center">سلام، من معراج قاری هستم 👋</h1>
-<h3 align="center">MrJooshan | دانشجوی مهندسی نرم‌افزار | توسعه‌دهنده وب و موبایل</h3>
+<!-- 🎨 بنر بالای پروفایل -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38BDF8&height=200&section=header&text=MrJooshan&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=معراج%20قاری&descAlignY=58&descSize=25" alt="Header Banner" width="100%" />
+</p>
 
+<!-- ✨ Typing SVG -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C+%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1;%D8%AA%D9%88%D8%B3%D8%B9%D9%87%E2%80%8C%D8%AF%D9%87%D9%86%D8%AF%D9%87+%D9%88%D8%A8+%D9%88+%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84;%D8%B9%D8%A7%D8%B4%D9%82+%DA%AF%D8%B1%D8%A8%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%82%D9%87%D9%88%D9%87%E2%80%8C%D8%AE%D9%88%D8%B1+%E2%98%95%F0%9F%90%B1" alt="Typing SVG" />
 </p>
+
+<h3 align="center">MrJooshan | دانشجوی مهندسی نرم‌افزار | توسعه‌دهنده وب و موبایل</h3>
 
 ---
 
