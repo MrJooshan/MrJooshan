@@ -1,6 +1,6 @@
 <!-- 🎨 بنر بالای پروفایل -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38BDF8&height=200&section=header&text=MrJooshan&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=معراج%20قاری&descAlignY=58&descSize=25" alt="Header Banner" width="100%" />
+  <img src="./Banner.png" alt="Header Banner" width="100%" />
 </p>
 
 <!-- ✨ Typing SVG -->
