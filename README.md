@@ -21,7 +21,7 @@
 ```yaml
 name: MrJooshan
 role: Software Engineering Student
-team: Soha (Saraye Andisheh va Honar)
+team: Saha (Saraye Andisheh va Honar)
 focus: Web & Mobile Development
 currently_building: Mehraban
 interests: Technology, UI/UX, Open Source
