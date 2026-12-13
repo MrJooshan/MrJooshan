@@ -52,6 +52,11 @@ motto: "Code with purpose."
 
 <div align="center">
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MrJooshan/MrJooshan/output/snake-dark.svg" alt="Snake Contribution" width="100%" />
+</p>
+
 **"قَدْرُ الرَّجُلِ عَلَی قَدْرِ هِمَّتِهِ"**
 
 *Greatness is measured by ambition.*
